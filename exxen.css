@@ -571,3 +571,23 @@ footer .fmarca{order:3;flex-basis:100%;font-size:11px;opacity:.5;}
 .ctafinal .os-app>span{font-size:14px;color:var(--ink-2);}
 @media (max-width:1024px){ .fgrid{grid-template-columns:1fr 1fr 1fr;} .fgrid>div:first-child{grid-column:1/-1;} }
 @media (max-width:640px){ .fgrid{grid-template-columns:1fr 1fr;} .fgrid>.fcol-app{grid-column:1/-1;} }
+/* ── Trabalhe conosco (21/11/2026) ── */
+.nav-links a.nav-vaga{display:inline-flex;align-items:center;gap:7px;}
+.nav-links a.nav-vaga::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(234,118,0,.55);animation:vagaPulso 2.2s infinite;}
+@keyframes vagaPulso{0%{box-shadow:0 0 0 0 rgba(234,118,0,.55);}70%{box-shadow:0 0 0 8px rgba(234,118,0,0);}100%{box-shadow:0 0 0 0 rgba(234,118,0,0);}}
+@media (prefers-reduced-motion:reduce){.nav-links a.nav-vaga::before{animation:none;}}
+.vaga-faixa{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;background:var(--ink-blue);color:#fff;border-radius:16px;padding:clamp(26px,4vw,44px) clamp(24px,4vw,52px);}
+.vaga-faixa h3{font-size:clamp(24px,3.2vw,38px);font-weight:500;margin-top:14px;}
+.vaga-faixa p{margin-top:10px;color:rgba(255,255,255,.78);font-size:15.5px;line-height:1.55;max-width:56ch;}
+.vaga-tag{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);}
+.vaga-tag i{width:8px;height:8px;border-radius:50%;background:var(--orange);display:inline-block;}
+.vaga-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(26px,4vw,46px);}
+.vaga-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+.vaga-meta span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--ink-2);}
+.vaga-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:34px;}
+.vaga-cols h4{font-size:15px;letter-spacing:0;}
+.vaga-lista{list-style:none;padding:0;margin-top:14px;display:flex;flex-direction:column;gap:11px;}
+.vaga-lista li{position:relative;padding-left:22px;font-size:14.5px;line-height:1.55;color:var(--ink-2);}
+.vaga-lista li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--orange);}
+@media (max-width:900px){.vaga-cols{grid-template-columns:1fr;}}
+.vaga-hero .grad{background:linear-gradient(90deg,rgba(6,18,26,.84),rgba(6,18,26,.5) 58%,rgba(6,18,26,.18)),linear-gradient(180deg,rgba(6,18,26,.45),rgba(6,18,26,0) 40%,rgba(6,18,26,.85));}
